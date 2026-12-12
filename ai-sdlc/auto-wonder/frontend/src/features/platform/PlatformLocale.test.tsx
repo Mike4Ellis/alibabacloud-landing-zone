@@ -46,7 +46,7 @@ describe('platform and about language boundaries', () => {
     server.use(http.get('/api/platform/branding', () => { reads++; return ok({ ...DEFAULT_BRANDING, canManage: true }); }));
     const { container } = mount();
     const name = await screen.findByLabelText('平台名称');
-    await waitFor(() => expect(name).toHaveValue('AutoWonder'));
+    await waitFor(() => expect(name).toHaveValue(DEFAULT_BRANDING.platformName));
     await userEvent.clear(name); await userEvent.type(name, rawName);
     const domain = screen.getByLabelText('部署域名'); await userEvent.clear(domain); await userEvent.type(domain, 'https://raw.example/+?a=1');
     await waitFor(() => expect(screen.getByRole('radio', { name: '海洋蓝' })).toBeEnabled()); await userEvent.click(screen.getByText('海洋蓝'));
@@ -134,7 +134,7 @@ describe('platform and about language boundaries', () => {
     let release!: () => void; let payload: unknown;
     server.use(http.put('/api/platform/branding', async ({ request }) => { payload = await request.json(); await new Promise<void>(resolve => { release = resolve; }); return ok({ ...DEFAULT_BRANDING, ...(payload as object) }); }));
     const success = vi.spyOn(message, 'success').mockImplementation(() => undefined as unknown as ReturnType<typeof message.success>);
-    mount(<BrandingConfigPage />); const name = await screen.findByLabelText('平台名称'); await waitFor(() => expect(name).toHaveValue('AutoWonder'));
+    mount(<BrandingConfigPage />); const name = await screen.findByLabelText('平台名称'); await waitFor(() => expect(name).toHaveValue(DEFAULT_BRANDING.platformName));
     await userEvent.clear(name); await userEvent.type(name, rawName); await userEvent.click(screen.getByRole('button', { name: /保存配置/ })); await waitFor(() => expect(release).toBeDefined());
     await language('en-US'); expect(screen.getByRole('button', { name: 'Save configuration' })).toBeInTheDocument(); await act(async () => { release(); });
     await waitFor(() => expect(success).toHaveBeenCalledWith('Platform configuration saved')); expect(payload).toMatchObject({ platformName: rawName, themeKey: 'aliyun-orange', primaryColor: '#f97316' }); expect(payload).not.toHaveProperty('appSecret');
@@ -154,7 +154,7 @@ describe('platform and about language boundaries', () => {
 describe('platform decorative alert and confirmation icons', () => {
   it('keeps branding and administrator information icons decorative in both languages', async () => {
     mount(<BrandingConfigPage />);
-    await waitFor(() => expect(screen.getByLabelText('平台名称')).toHaveValue('AutoWonder'));
+    await waitFor(() => expect(screen.getByLabelText('平台名称')).toHaveValue(DEFAULT_BRANDING.platformName));
     for (const locale of ['zh-CN', 'en-US']) {
       await language(locale);
       expect.soft(within(screen.getByRole('alert')).queryByRole('img')).not.toBeInTheDocument();

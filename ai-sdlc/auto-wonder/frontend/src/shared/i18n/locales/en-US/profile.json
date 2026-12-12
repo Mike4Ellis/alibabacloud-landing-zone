@@ -89,11 +89,11 @@
     "title": "Enterprise identity",
     "loadFailed": "Failed to load enterprise identities",
     "empty": "No enterprise identity is bound yet",
-    "hint": "After binding, you can sign in to AutoWonder with your company identity provider. Bindings use stable subject identifiers and accounts are never merged by email address.",
+    "hint": "After binding, you can sign in to LumenX with your company identity provider. Bindings use stable subject identifiers and accounts are never merged by email address.",
     "bind": "Bind {{name}}",
     "bindFailed": "Could not start binding. Please try again later.",
     "unbind": "Unbind",
-    "unbindConfirm": "After unbinding, this enterprise identity can no longer sign in to AutoWonder. Unbind it?",
+    "unbindConfirm": "After unbinding, this enterprise identity can no longer sign in to LumenX. Unbind it?",
     "unbindConfirmOk": "Confirm unbind",
     "unbound": "Enterprise identity unbound",
     "unbindFailed": "Could not unbind. Please try again later."

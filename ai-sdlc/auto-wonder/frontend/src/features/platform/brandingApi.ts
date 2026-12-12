@@ -38,7 +38,7 @@ export interface UpdateDingTalkImChannelParams {
 }
 
 export const DEFAULT_BRANDING: PlatformBranding = {
-  platformName: 'AutoWonder',
+  platformName: 'LumenX',
   logoUrl: '/logo.svg',
   themeKey: 'aliyun-orange',
   primaryColor: '#f97316',
