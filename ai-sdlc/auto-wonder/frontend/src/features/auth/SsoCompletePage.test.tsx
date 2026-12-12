@@ -103,7 +103,7 @@ describe('SsoCompletePage', () => {
     renderPage('/sso/complete?ticket=used-ticket');
 
     expect(await screen.findByTestId('sso-error')).toBeInTheDocument();
-    expect(screen.getByText('暂时无法进入 AutoWonder')).toBeInTheDocument();
+    expect(screen.getByText('暂时无法进入 LumenX')).toBeInTheDocument();
     expect(screen.getByText('绑定票据无效或已过期')).toBeInTheDocument();
     expect(screen.queryByTestId('route-probe')).not.toBeInTheDocument();
     expect(useAuthStore.getState().accessToken).toBeNull();
@@ -254,7 +254,7 @@ describe('SsoCompletePage', () => {
     renderPage('/sso/complete?bound=1');
 
     expect(screen.getByTestId('sso-bound')).toBeInTheDocument();
-    expect(screen.getByText('绑定成功，之后可使用该企业身份登录 AutoWonder。')).toBeInTheDocument();
+    expect(screen.getByText('绑定成功，之后可使用该企业身份登录 LumenX。')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: '返回个人设置' })).toBeInTheDocument();
 
     await userEvent.click(screen.getByRole('button', { name: '返回个人设置' }));
@@ -277,7 +277,7 @@ describe('SsoCompletePage', () => {
     ['36003', '企业身份验证失败，请重新发起登录。'],
     ['36004', '该登录请求已失效或被重复使用，请重新发起登录。'],
     ['36005', '该登录请求已失效或被重复使用，请重新发起登录。'],
-    ['36006', '该企业身份已绑定到其他 AutoWonder 账号，如需合并请联系管理员。'],
+    ['36006', '该企业身份已绑定到其他 LumenX 账号，如需合并请联系管理员。'],
     ['36007', '该账号已被禁用，请联系工作空间管理员。'],
     ['36009', '该企业登录方式当前不可用，请联系管理员。'],
     ['36012', '登录凭据已失效，请重新发起登录。'],
@@ -286,7 +286,7 @@ describe('SsoCompletePage', () => {
     renderPage(`/sso/complete?error=${code}`);
 
     expect(screen.getByTestId('sso-error')).toBeInTheDocument();
-    expect(screen.getByText('暂时无法进入 AutoWonder')).toBeInTheDocument();
+    expect(screen.getByText('暂时无法进入 LumenX')).toBeInTheDocument();
     expect(screen.getByText(message)).toBeInTheDocument();
   });
 

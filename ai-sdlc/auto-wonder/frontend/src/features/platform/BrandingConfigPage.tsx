@@ -243,7 +243,7 @@ export function BrandingConfigPage() {
               name="platformName"
               rules={[{ required: true, message: t('platformNameRequired') }]}
             >
-              <Input maxLength={128} placeholder="AutoWonder" />
+              <Input maxLength={128} placeholder="LumenX" />
             </Form.Item>
             <Form.Item
               label={t('domain')}

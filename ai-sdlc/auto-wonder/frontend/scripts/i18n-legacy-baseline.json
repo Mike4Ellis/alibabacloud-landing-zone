@@ -215,7 +215,7 @@
   {"file":"src/features/open-platform/McpTokenSettingsPanel.tsx","kind":"literal","text":"Claude","reason":"Client brand, identical in both locales."},
   {"file":"src/features/open-platform/McpTokenSettingsPanel.tsx","kind":"literal","text":"Qoder","reason":"Client brand, identical in both locales."},
   {"file":"src/features/open-platform/McpTokenSettingsPanel.tsx","kind":"literal","text":"Cursor","reason":"Client brand, identical in both locales."},
-  {"file":"src/features/platform/BrandingConfigPage.tsx","kind":"literal","text":"AutoWonder","reason":"Brand syntax example; the editable platform name and payload remain raw."},
+  {"file":"src/features/platform/BrandingConfigPage.tsx","kind":"literal","text":"LumenX","reason":"Brand syntax example; the editable platform name and payload remain raw."},
   {"file":"src/features/platform/BrandingConfigPage.tsx","kind":"literal","text":"https://wonder.example.com","reason":"Deployment URL syntax example, identical in both locales."},
   {"file":"src/features/platform/BrandingConfigPage.tsx","kind":"literal","text":"FEISHU","reason":"Stable provider discriminator; the visible provider and App ID labels are localized."},
   {"file":"src/features/platform/BrandingConfigPage.tsx","kind":"literal","text":"FEISHU","reason":"Stable provider discriminator; the visible provider and App ID labels are localized."},

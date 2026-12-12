@@ -439,7 +439,7 @@ export const handlers = [
       code: '0',
       message: '',
       data: {
-        platformName: 'AutoWonder',
+        platformName: 'LumenX',
         logoUrl: '/logo.svg',
         themeKey: 'aliyun-orange',
         primaryColor: '#f97316',
@@ -459,7 +459,7 @@ export const handlers = [
       code: '0',
       message: '',
       data: {
-        platformName: 'AutoWonder',
+        platformName: 'LumenX',
         logoUrl: '/logo.svg',
         themeKey: 'aliyun-orange',
         primaryColor: '#f97316',

@@ -89,11 +89,11 @@
     "title": "企业身份",
     "loadFailed": "企业身份加载失败",
     "empty": "尚未绑定企业身份",
-    "hint": "绑定企业身份后可使用公司身份系统登录 AutoWonder；身份按稳定主体标识绑定，不根据邮箱自动合并。",
+    "hint": "绑定企业身份后可使用公司身份系统登录 LumenX；身份按稳定主体标识绑定，不根据邮箱自动合并。",
     "bind": "绑定 {{name}}",
     "bindFailed": "无法发起绑定，请稍后重试",
     "unbind": "解绑",
-    "unbindConfirm": "解绑后该企业身份将无法登录 AutoWonder，确认解绑？",
+    "unbindConfirm": "解绑后该企业身份将无法登录 LumenX，确认解绑？",
     "unbindConfirmOk": "确认解绑",
     "unbound": "企业身份已解绑",
     "unbindFailed": "解绑失败，请稍后重试"

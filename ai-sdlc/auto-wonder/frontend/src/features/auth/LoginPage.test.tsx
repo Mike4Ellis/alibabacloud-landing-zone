@@ -206,9 +206,9 @@ describe('LoginPage', () => {
     const first = await screen.findByRole('link', { name: '使用 企业 ADFS 登录' });
     expect(first).toHaveAttribute('href', '/api/auth/sso/3/start');
     expect(screen.getByRole('link', { name: '使用 Contoso 登录' })).toHaveAttribute('href', '/api/auth/sso/5/start');
-    expect(screen.getByText('选择公司的身份系统登录 AutoWonder')).toBeInTheDocument();
+    expect(screen.getByText('选择公司的身份系统登录 LumenX')).toBeInTheDocument();
     expect(screen.getByText('或')).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: '使用 AutoWonder 账号登录' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: '使用 LumenX 账号登录' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: '登录' })).toBeInTheDocument();
     expect(screen.getByLabelText(/用户名/)).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /登\s*录/ })).toBeInTheDocument();
@@ -243,8 +243,8 @@ describe('LoginPage', () => {
 
     expect(await screen.findByLabelText(/用户名/)).toBeInTheDocument();
     await waitFor(() => expect(providersFetched).toBe(true));
-    expect(screen.queryByText('选择公司的身份系统登录 AutoWonder')).not.toBeInTheDocument();
-    expect(screen.queryByText('使用 AutoWonder 账号登录')).not.toBeInTheDocument();
+    expect(screen.queryByText('选择公司的身份系统登录 LumenX')).not.toBeInTheDocument();
+    expect(screen.queryByText('使用 LumenX 账号登录')).not.toBeInTheDocument();
     expect(screen.queryByText('或')).not.toBeInTheDocument();
 
     const user = userEvent.setup();
@@ -287,7 +287,7 @@ describe('LoginPage', () => {
     renderLogin();
 
     await waitFor(() => expect(providersFetched).toBe(true));
-    expect(screen.queryByText('选择公司的身份系统登录 AutoWonder')).not.toBeInTheDocument();
+    expect(screen.queryByText('选择公司的身份系统登录 LumenX')).not.toBeInTheDocument();
     expect(screen.queryByText('服务暂时不可用')).not.toBeInTheDocument();
 
     const user = userEvent.setup();

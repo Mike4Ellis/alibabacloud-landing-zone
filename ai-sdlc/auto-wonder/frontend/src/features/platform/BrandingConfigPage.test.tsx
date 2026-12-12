@@ -151,7 +151,7 @@ describe('BrandingConfigPage', () => {
       expect(upload.mock.calls[count][0]).toMatchObject({ name: `logo.${ext}`, type });
       await waitFor(() => {
         expect(screen.getByRole('img', { name: 'AutoWonder' })).toHaveAttribute('src', '/api/platform/branding/logo?v=2');
-        expect(screen.getByRole('link', { name: /AutoWonder，返回工作空间列表/ }).querySelector('img'))
+        expect(screen.getByRole('link', { name: /LumenX，返回工作空间列表/ }).querySelector('img'))
           .toHaveAttribute('src', '/api/platform/branding/logo?v=2');
       });
     }
@@ -221,7 +221,7 @@ describe('BrandingConfigPage', () => {
 
     renderPage();
 
-    const nameInput = await screen.findByPlaceholderText('AutoWonder');
+    const nameInput = await screen.findByPlaceholderText('LumenX');
     await waitFor(() => expect(nameInput).not.toBeDisabled());
     await userEvent.clear(nameInput);
     await userEvent.type(nameInput, 'WonderHub');
@@ -424,7 +424,7 @@ describe('BrandingConfigPage', () => {
 
     renderPage();
 
-    const nameInput = await screen.findByPlaceholderText('AutoWonder');
+    const nameInput = await screen.findByPlaceholderText('LumenX');
     await waitFor(() => expect(nameInput).not.toBeDisabled());
 
     const logoImg = screen.getByRole('img', { name: 'AutoWonder' });
@@ -469,7 +469,7 @@ describe('BrandingConfigPage', () => {
   it('leaves directly with unsaved branding edits instead of prompting', async () => {
     renderPageWithLocation();
 
-    const nameInput = await screen.findByPlaceholderText('AutoWonder');
+    const nameInput = await screen.findByPlaceholderText('LumenX');
     await waitFor(() => expect(nameInput).not.toBeDisabled());
     await userEvent.clear(nameInput);
     await userEvent.type(nameInput, 'WonderHub');
